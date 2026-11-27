@@ -18,7 +18,7 @@ require __DIR__ . '/includes/header.php';
 <main>
   <section class="hero-slider" aria-label="Xe nổi bật" data-slider>
     <?php $slides = [
-      ['VinFast VF 3', 'Dáng nhỏ, cá tính lớn', 1, 'images/banners/banner-1.jpg'],
+      ['VinFast VF 3', 'DÁNG NHỎ, cá tính lớn', 1, 'images/banners/banner-1.jpg'],
       ['VinFast VF 6', 'Chuyển động cùng tương lai', 3, 'images/banners/banner-2.jpg'],
       ['VinFast VF 9', 'Rộng mở mọi hành trình', 6, 'images/banners/banner-3.jpg'],
     ]; foreach ($slides as $i => $slide): ?>
